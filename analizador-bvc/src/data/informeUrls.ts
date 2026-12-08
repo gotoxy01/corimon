@@ -1,0 +1,31 @@
+/** Mejores URLs auditadas conocidas por id de emisora */
+export const informeUrls: Record<string, string> = {
+  'crm-a':
+    'https://www.bolsadecaracas.com/corimon-c-a-y-subsidiarias-informacion-financiera-auditada-al-31-de-marzo-de-2025-2024/',
+  efe: 'https://www.bolsadecaracas.com/productos-efe-s-a-y-subsidiaria-estados-financieros-auditados-septiembre-2026-2025/',
+  cgq: 'https://www.bolsadecaracas.com/corporacion-grupo-quimico-ca-informacion-financiera-auditada-correspondiente-al-31-de-diciembre-2025-comparativo-2024/',
+  mpa: 'https://www.bolsadecaracas.com/manufacturas-de-papel-c-a-manpa-s-a-c-a-y-subsidiarias-estados-financieros-auditados-informacion-financiera-diciembre-2024-y-2023/',
+  rst: 'https://www.bolsadecaracas.com/c-a-ron-santa-teresa-saca-y-companias-filiales-estados-financieros-al-30-de-junio-de-2026-informacion-financiera-auditada/',
+  svs: 'https://www.bolsadecaracas.com/siderurgica-venezolana-sivensa-s-a-informacion-financiera-al-30-de-septiembre-de-2025-auditado/',
+  env: 'https://www.bolsadecaracas.com/envases-venezolanos-s-a-y-subsidiarias-estados-financieros-auditados-al-31-de-agosto-de-2026-y-31-de-agosto-de-2025/',
+  dom: 'https://www.bolsadecaracas.com/dominguez-cia-sa-y-companias-filiales-estados-financieros-consolidados-mayo-2026-auditado-informacion-financiera/',
+  bvcc:
+    'https://www.bolsadecaracas.com/bolsa-de-valores-de-caracas-ca-informacion-financiera-auditada-estados-financieros-correspondiente-diciembre-2025-2024/',
+  tdv: 'https://www.bolsadecaracas.com/c-a-nacional-telefonos-de-venezuela-cantv-informacion-financiera-diciembre-2025-2024-auditado-dictamen-de-los-contadores-publicos-mcr-asociados/',
+  fnv: 'https://www.bolsadecaracas.com/c-a-fabrica-nacional-de-vidrio-y-subsidiaria-informacion-financiera-octubre-2025-2024-estados-financieros-auditados/',
+  bpv: 'https://www.bolsadecaracas.com/banco-provincial-sa-banco-universal-informacion-financiera-auditada-cierre-1er-semestre-2026/',
+  bnc: 'https://www.bolsadecaracas.com/banco-nacional-de-credito-c-a-banco-universal-y-sucursal-en-el-exterior-informacion-financiera-auditada-al-31-dediciembre-de-2025-y-31-de-junio-de-2025/',
+  bvl: 'https://www.bolsadecaracas.com/banco-de-venezuela-s-a-banco-universal-informacion-financiera-estados-financieros-auditados-primer-semestre-2026/',
+  abc: 'https://www.bolsadecaracas.com/banco-del-caribe-c-a-banco-universal-informacion-financiera-auditada-al-30-de-junio-de-2026-y-31-de-diciembre-de-2025/',
+  mvz: 'https://www.bolsadecaracas.com/mercantil-servicios-financieros-c-a-y-sus-filiales-informacion-financiera-auditada-al-31-de-diciembre-de-2025-y-30-de-junio-de-2025/',
+  gzl: 'https://www.bolsadecaracas.com/grupo-zuliano-c-a-estados-financieros-consolidados-informacion-financiera-febrero-2026-auditado/',
+  gmc: 'https://www.bolsadecaracas.com/grupo-mantra-corp-c-a-estados-financieros-correspondiente-al-cierre-economico-diciembre-2025-vs-2024-informacion-financiera-auditada/',
+  icp: 'https://www.bolsadecaracas.com/inversiones-crecepymes-ca-informacion-financiera-al-31-de-diciembre-de-2025-vs-2024-estados-financieros-auditados/',
+  piv: 'https://www.bolsadecaracas.com/pivca-promotora-de-inversiones-y-valores-c-a-informacion-financiera-estados-financieros-auditados-diciembre-2025-comparativo-2024/',
+  alz: 'https://www.bolsadecaracas.com/alalza-inversiones-c-a-informacion-financiera-estados-financieros-auditados-correpondiente-cierre-economico-diciembre-de-2025-2024/',
+  tpg: 'https://www.bolsadecaracas.com/c-a-telares-de-palo-grande-y-su-filial-informacion-financiera-auditada-al-31-de-diciembre-de-2025-y-31-de-diciembre-de-2024/',
+  ffv: 'https://www.bolsadecaracas.com/fivenca-fondo-de-capital-privado-s-a-informacion-financiera-estados-financieros-auditados-diciembre-2024-comparativo-2023/',
+  ivc: 'https://www.bolsadecaracas.com/invaca-investment-company-s-a-c-a-y-sus-filiales-informacion-financiera-junio-2025-auditado/',
+  ptn: 'https://www.bolsadecaracas.com/protinal-c-a-y-filiales-informacion-financiera-auditada-al-31-de-agosto-de-2024-2023/',
+  ccr: 'https://www.bolsadecaracas.com/ceramica-carabobo-saca-y-subsidiarias-estados-financieros-consolidados-correspondiente-para-abril-2024-auditado/',
+}

@@ -1,0 +1,6 @@
+Fuente oficial Corimon (CRM.A)
+URL: https://www.bolsadecaracas.com/corimon-c-a-y-subsidiarias-informacion-financiera-auditada-al-31-de-marzo-de-2023-2022/
+Publicado: 4 de septiembre de 2023
+Contenido publicado en la web: imágenes de 4 páginas de estados básicos (situación financiera, resultados, patrimonio, flujos de efectivo), expresados en bolívares constantes.
+Imágenes de trabajo locales: ../data/corimon-pages/page1.jpg … page4.jpg (descargadas desde wp-content/uploads/2023/09/ de bolsadecaracas.com)
+Notas 10–60: no publicadas como imagen/PDF en esa página de la BVC.
